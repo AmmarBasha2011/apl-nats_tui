@@ -1,0 +1,20 @@
+{
+  "name": "nats_tui",
+  "package": "nats-tui",
+  "version": "1.0.0",
+  "title": "مكتبة nats_tui للغة APL",
+  "description": "مكتبة nats_tui للغة APL. كلمات عربية للغة APL تلف حزمة nats_tui.",
+  "entry": "nats_tui_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nats-tui"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nats_tui"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nats_tui"
+}
